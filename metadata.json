@@ -1,0 +1,6 @@
+{
+  "name": "신도가구",
+  "description": "시간이 지나도 질리지 않는 건축적 비례와 장인정신으로 완성하는 프리미엄 원목·모던 디자인 가구 브랜드 신도가구.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

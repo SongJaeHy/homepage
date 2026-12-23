@@ -1,0 +1,2662 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>신도가구 — 시간이 머물수록 깊어지는 가구의 질서</title>
+  <meta name="description" content="시간이 지나도 질리지 않는 건축적 비례와 장인정신으로 완성하는 프리미엄 원목·모던 디자인 가구 브랜드 신도가구." />
+  <meta property="og:title" content="신도가구 — 시간이 머물수록 깊어지는 가구의 질서" />
+  <meta property="og:description" content="시간이 지나도 질리지 않는 건축적 비례와 장인정신으로 완성하는 프리미엄 원목·모던 디자인 가구 브랜드 신도가구." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    /* =====================================================================
+       신도가구 Design System
+       Strict 4-Color Palette:
+         --bg:     #F7F5F0  (Warm Alabaster)
+         --ink:    #1E1C1A  (Deep Espresso Charcoal)
+         --walnut: #6E5D4F  (Muted Walnut)
+         --line:   #CFCAC2  (Stone Gray Line)
+    ===================================================================== */
+    :root {
+      --bg: #F7F5F0;
+      --ink: #1E1C1A;
+      --walnut: #6E5D4F;
+      --line: #CFCAC2;
+
+      /* Tonal opacity variations strictly derived from the 4 base colors */
+      --bg-96: rgba(247, 245, 240, 0.96);
+      --bg-78: rgba(247, 245, 240, 0.78);
+      --bg-60: rgba(247, 245, 240, 0.60);
+      --bg-18: rgba(247, 245, 240, 0.18);
+      --ink-82: rgba(30, 28, 26, 0.82);
+      --ink-68: rgba(30, 28, 26, 0.68);
+      --ink-12: rgba(30, 28, 26, 0.12);
+      --ink-05: rgba(30, 28, 26, 0.05);
+      --walnut-14: rgba(110, 93, 79, 0.14);
+      --walnut-08: rgba(110, 93, 79, 0.08);
+      --walnut-05: rgba(110, 93, 79, 0.05);
+      --line-55: rgba(207, 202, 194, 0.55);
+      --line-28: rgba(207, 202, 194, 0.28);
+      --line-16: rgba(207, 202, 194, 0.16);
+
+      --font-serif: 'Noto Serif KR', Georgia, 'Batang', serif;
+      --font-sans: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif;
+
+      --container: 1280px;
+      --gutter: clamp(20px, 4vw, 48px);
+      --section-pad: clamp(88px, 10vw, 136px);
+      --ease-calm: cubic-bezier(0.16, 1, 0.3, 1);
+      --header-h: 72px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      background-color: var(--bg);
+      color: var(--ink);
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      font-weight: 400;
+      line-height: 1.75;
+      background-color: var(--bg);
+      color: var(--ink);
+      word-break: keep-all;
+      overflow-wrap: break-word;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+      font: inherit;
+      color: inherit;
+    }
+
+    button {
+      background: none;
+      border: 0;
+      cursor: pointer;
+    }
+
+    img,
+    svg {
+      display: block;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--walnut);
+      outline-offset: 3px;
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    /* Architectural Container & 12-Column Grid */
+    .container {
+      width: 100%;
+      max-width: calc(var(--container) + var(--gutter) * 2);
+      margin-inline: auto;
+      padding-inline: var(--gutter);
+    }
+
+    .grid-12 {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      column-gap: clamp(16px, 2.2vw, 32px);
+    }
+
+    .hairline-top {
+      border-top: 1px solid var(--line);
+    }
+
+    .hairline-bottom {
+      border-bottom: 1px solid var(--line);
+    }
+
+    /* Quiet Typographic Kicker */
+    .kicker {
+      font-family: var(--font-sans);
+      font-size: 0.8125rem;
+      font-weight: 400;
+      letter-spacing: 0.04em;
+      color: var(--walnut);
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .kicker-light {
+      color: var(--line);
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-weight: 500;
+      font-size: clamp(1.75rem, 3.2vw, 2.6rem);
+      line-height: 1.32;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+      text-wrap: balance;
+    }
+
+    .section-lead {
+      font-size: clamp(0.95rem, 1.15vw, 1.02rem);
+      font-weight: 300;
+      line-height: 1.82;
+      color: var(--ink-68);
+      max-width: 58ch;
+    }
+
+    /* Scroll Fade-up Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.85s var(--ease-calm), transform 0.85s var(--ease-calm);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-delay-1 { transition-delay: 0.08s; }
+    .reveal-delay-2 { transition-delay: 0.16s; }
+    .reveal-delay-3 { transition-delay: 0.24s; }
+
+    /* =====================================================================
+       Top Fixed Navigation (Strict 3-Zone Contract)
+    ===================================================================== */
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      height: var(--header-h);
+      display: flex;
+      align-items: center;
+      background-color: transparent;
+      border-bottom: 1px solid var(--line-16);
+      color: var(--bg);
+      transition:
+        background-color 0.35s var(--ease-calm),
+        color 0.35s var(--ease-calm),
+        border-color 0.35s var(--ease-calm),
+        backdrop-filter 0.35s var(--ease-calm);
+    }
+
+    .site-header.is-scrolled {
+      background-color: var(--bg-96);
+      color: var(--ink);
+      border-bottom-color: var(--line);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+
+    .header-inner {
+      width: 100%;
+      max-width: calc(var(--container) + var(--gutter) * 2);
+      margin-inline: auto;
+      padding-inline: var(--gutter);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+    }
+
+    .brand {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      white-space: nowrap;
+      flex-shrink: 0;
+      line-height: 1;
+      padding: 8px 0;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 36px;
+    }
+
+    .nav-link {
+      position: relative;
+      font-size: 0.875rem;
+      font-weight: 400;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+      flex-shrink: 0;
+      padding: 6px 0;
+      opacity: 0.88;
+      transition: opacity 0.2s ease;
+    }
+
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 2px;
+      height: 1px;
+      background-color: currentColor;
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 0.28s var(--ease-calm);
+    }
+
+    .nav-link:hover {
+      opacity: 1;
+    }
+
+    .nav-link:hover::after,
+    .nav-link.is-active::after {
+      transform: scaleX(1);
+    }
+
+    .header-action {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      height: 40px;
+      padding: 0 20px;
+      font-size: 0.8125rem;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      white-space: nowrap;
+      flex-shrink: 0;
+      border: 1px solid var(--bg-60);
+      color: var(--bg);
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .nav-cta:hover {
+      background-color: var(--bg);
+      color: var(--ink);
+      border-color: var(--bg);
+    }
+
+    .site-header.is-scrolled .nav-cta {
+      border-color: var(--ink);
+      color: var(--ink);
+    }
+
+    .site-header.is-scrolled .nav-cta:hover {
+      background-color: var(--ink);
+      color: var(--bg);
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 44px;
+      height: 44px;
+      align-items: center;
+      justify-content: center;
+      color: currentColor;
+      flex-shrink: 0;
+    }
+
+    /* Mobile Drawer Menu (opens downward from fixed top bar, not a sidebar) */
+    .mobile-menu {
+      position: fixed;
+      top: var(--header-h);
+      left: 0;
+      right: 0;
+      z-index: 99;
+      background-color: var(--bg);
+      color: var(--ink);
+      border-bottom: 1px solid var(--line);
+      padding: 12px var(--gutter) 28px;
+      transform: translateY(-10px);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.25s var(--ease-calm), transform 0.25s var(--ease-calm), visibility 0.25s;
+    }
+
+    .mobile-menu.is-open {
+      transform: translateY(0);
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    .mobile-menu-list {
+      display: flex;
+      flex-direction: column;
+      list-style: none;
+    }
+
+    .mobile-menu-list a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 52px;
+      border-bottom: 1px solid var(--line-55);
+      font-family: var(--font-serif);
+      font-size: 1.05rem;
+      font-weight: 400;
+    }
+
+    .mobile-menu-cta {
+      margin-top: 20px;
+      width: 100%;
+      height: 48px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--ink);
+      color: var(--bg);
+      font-size: 0.9rem;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+    }
+
+    /* =====================================================================
+       Section 1: Hero
+    ===================================================================== */
+    .hero {
+      position: relative;
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding-top: calc(var(--header-h) + clamp(36px, 7vh, 72px));
+      padding-bottom: clamp(28px, 4vh, 44px);
+      background:
+        radial-gradient(ellipse 68% 72% at 76% 42%, rgba(110, 93, 79, 0.36) 0%, rgba(110, 93, 79, 0.08) 46%, rgba(30, 28, 26, 0) 76%),
+        radial-gradient(ellipse 52% 58% at 14% 88%, rgba(110, 93, 79, 0.2) 0%, rgba(30, 28, 26, 0) 70%),
+        linear-gradient(162deg, #1E1C1A 0%, #25221E 44%, #1E1C1A 100%);
+      color: var(--bg);
+      overflow: hidden;
+    }
+
+    /* Architectural SVG Artwork Layer */
+    .hero-visual {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .hero-visual svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    .hero-body {
+      position: relative;
+      z-index: 2;
+      flex: 1;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-grid {
+      align-items: end;
+      row-gap: 40px;
+    }
+
+    .hero-content {
+      grid-column: 1 / span 7;
+    }
+
+    .hero-meta {
+      font-size: 0.8125rem;
+      letter-spacing: 0.05em;
+      color: var(--line);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .hero-title {
+      font-family: var(--font-serif);
+      font-weight: 500;
+      font-size: clamp(2.15rem, 5.1vw, 4.1rem);
+      line-height: 1.24;
+      letter-spacing: -0.025em;
+      color: var(--bg);
+      text-wrap: balance;
+      margin-bottom: 28px;
+    }
+
+    .hero-sub {
+      font-size: clamp(0.95rem, 1.25vw, 1.0625rem);
+      font-weight: 300;
+      line-height: 1.85;
+      color: var(--bg-78);
+      max-width: 48ch;
+      margin-bottom: 44px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .btn-primary-light {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      min-height: 52px;
+      padding: 0 32px;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-size: 0.9rem;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      white-space: nowrap;
+      transition: background-color 0.2s ease, transform 0.2s var(--ease-calm);
+    }
+
+    .btn-primary-light:hover {
+      background-color: var(--line);
+      transform: translateY(-1px);
+    }
+
+    .btn-link-light {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 0 2px;
+      font-size: 0.875rem;
+      font-weight: 400;
+      letter-spacing: 0.03em;
+      color: var(--bg-78);
+      border-bottom: 1px solid var(--line-28);
+      white-space: nowrap;
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn-link-light:hover {
+      color: var(--bg);
+      border-bottom-color: var(--bg);
+    }
+
+    /* Right Hero Architectural Caption Column */
+    .hero-aside {
+      grid-column: 9 / span 4;
+      padding-top: 24px;
+      border-top: 1px solid var(--line-28);
+    }
+
+    .hero-spec-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      font-size: 0.8125rem;
+      color: var(--bg-60);
+    }
+
+    .hero-spec-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--line-16);
+    }
+
+    .hero-spec-row strong {
+      font-weight: 400;
+      color: var(--bg);
+    }
+
+    .hero-footer {
+      position: relative;
+      z-index: 2;
+      margin-top: clamp(32px, 6vh, 64px);
+    }
+
+    .hero-footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line-28);
+      font-size: 0.8125rem;
+      color: var(--line);
+    }
+
+    .hero-domains {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .scroll-cue {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      letter-spacing: 0.04em;
+      color: var(--bg-78);
+      white-space: nowrap;
+      transition: color 0.2s ease, transform 0.2s var(--ease-calm);
+    }
+
+    .scroll-cue:hover {
+      color: var(--bg);
+      transform: translateY(2px);
+    }
+
+    /* =====================================================================
+       Section 2: Core Values (3 Principles)
+    ===================================================================== */
+    .values-section {
+      padding-block: var(--section-pad);
+      background-color: var(--bg);
+    }
+
+    .section-head {
+      row-gap: 24px;
+      margin-bottom: clamp(56px, 6vw, 84px);
+      align-items: end;
+    }
+
+    .section-head-left {
+      grid-column: 1 / span 4;
+    }
+
+    .section-head-right {
+      grid-column: 5 / span 8;
+    }
+
+    .section-head-right .section-lead {
+      margin-top: 18px;
+    }
+
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      column-gap: clamp(28px, 3.6vw, 56px);
+      row-gap: 48px;
+    }
+
+    .value-item {
+      padding-top: 28px;
+      border-top: 1px solid var(--ink);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .value-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 32px;
+    }
+
+    .value-index {
+      font-family: var(--font-serif);
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--walnut);
+      letter-spacing: 0.04em;
+    }
+
+    .value-icon {
+      color: var(--walnut);
+    }
+
+    .value-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.2rem, 1.65vw, 1.4rem);
+      font-weight: 500;
+      line-height: 1.4;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+      margin-bottom: 16px;
+      text-wrap: balance;
+    }
+
+    .value-desc {
+      font-size: 0.9375rem;
+      font-weight: 300;
+      line-height: 1.82;
+      color: var(--ink-68);
+      margin-bottom: 28px;
+      flex: 1;
+    }
+
+    .value-meta {
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      font-size: 0.8125rem;
+      color: var(--walnut);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Architectural Joinery Blueprint Strip */
+    .joinery-plate {
+      margin-top: clamp(64px, 7vw, 96px);
+      padding: clamp(28px, 4vw, 44px);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      background: linear-gradient(135deg, var(--walnut-05) 0%, rgba(247, 245, 240, 0.4) 55%, var(--walnut-08) 100%);
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: clamp(24px, 3vw, 40px);
+      align-items: center;
+    }
+
+    .joinery-caption {
+      grid-column: 1 / span 4;
+    }
+
+    .joinery-caption-title {
+      font-family: var(--font-serif);
+      font-size: 1.05rem;
+      font-weight: 500;
+      margin-top: 8px;
+      margin-bottom: 10px;
+      color: var(--ink);
+    }
+
+    .joinery-caption-text {
+      font-size: 0.875rem;
+      font-weight: 300;
+      color: var(--ink-68);
+      line-height: 1.72;
+    }
+
+    .joinery-diagram {
+      grid-column: 5 / span 8;
+    }
+
+    .joinery-diagram svg {
+      width: 100%;
+      height: auto;
+    }
+
+    /* =====================================================================
+       Section 3: Collection & Bespoke Services
+    ===================================================================== */
+    .collection-section {
+      padding-block: var(--section-pad);
+      background-color: var(--bg);
+      border-top: 1px solid var(--line);
+    }
+
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 4px 28px;
+      margin-top: 32px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .filter-btn {
+      position: relative;
+      min-height: 44px;
+      padding: 0 2px;
+      font-size: 0.875rem;
+      font-weight: 400;
+      color: var(--ink-68);
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: color 0.2s ease;
+    }
+
+    .filter-btn::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -1px;
+      height: 1.5px;
+      background-color: var(--ink);
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 0.25s var(--ease-calm);
+    }
+
+    .filter-btn:hover {
+      color: var(--ink);
+    }
+
+    .filter-btn.is-active {
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .filter-btn.is-active::after {
+      transform: scaleX(1);
+    }
+
+    .collection-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: clamp(28px, 4vw, 60px);
+      row-gap: clamp(56px, 6vw, 88px);
+      margin-top: clamp(48px, 5vw, 68px);
+    }
+
+    .collection-card {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      transition: opacity 0.3s ease, transform 0.35s var(--ease-calm);
+    }
+
+    .collection-card.is-hidden {
+      display: none;
+    }
+
+    .collection-frame {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      width: 100%;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background:
+        radial-gradient(ellipse 85% 65% at 72% 18%, rgba(247, 245, 240, 0.9) 0%, rgba(247, 245, 240, 0) 65%),
+        linear-gradient(155deg, #F7F5F0 0%, rgba(207, 202, 194, 0.28) 54%, rgba(110, 93, 79, 0.14) 100%);
+      margin-bottom: 24px;
+    }
+
+    .collection-frame.tone-dark {
+      background:
+        radial-gradient(ellipse 75% 65% at 24% 20%, rgba(110, 93, 79, 0.34) 0%, rgba(30, 28, 26, 0) 70%),
+        linear-gradient(160deg, #1E1C1A 0%, #2B2723 58%, #1E1C1A 100%);
+      border-color: var(--ink);
+    }
+
+    .collection-frame svg {
+      width: 100%;
+      height: 100%;
+      transition: transform 0.65s var(--ease-calm);
+    }
+
+    .collection-card:hover .collection-frame svg {
+      transform: scale(1.02);
+    }
+
+    .collection-meta-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.8125rem;
+      color: var(--walnut);
+      margin-bottom: 10px;
+    }
+
+    .collection-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.3rem, 1.9vw, 1.55rem);
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      line-height: 1.35;
+      color: var(--ink);
+      margin-bottom: 12px;
+    }
+
+    .collection-desc {
+      font-size: 0.9375rem;
+      font-weight: 300;
+      line-height: 1.8;
+      color: var(--ink-68);
+      margin-bottom: 24px;
+      max-width: 56ch;
+    }
+
+    .spec-table {
+      width: 100%;
+      border-top: 1px solid var(--line);
+      margin-top: auto;
+    }
+
+    .spec-row {
+      display: grid;
+      grid-template-columns: 96px minmax(0, 1fr);
+      gap: 16px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--line-55);
+      font-size: 0.84rem;
+      line-height: 1.6;
+    }
+
+    .spec-label {
+      color: var(--walnut);
+      font-weight: 400;
+    }
+
+    .spec-value {
+      color: var(--ink);
+      font-weight: 400;
+    }
+
+    .collection-action {
+      margin-top: 20px;
+      align-self: flex-start;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 0;
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--ink);
+      border-bottom: 1px solid var(--ink);
+      transition: color 0.2s ease, border-color 0.2s ease, gap 0.2s var(--ease-calm);
+    }
+
+    .collection-action:hover {
+      color: var(--walnut);
+      border-bottom-color: var(--walnut);
+      gap: 12px;
+    }
+
+    /* =====================================================================
+       Section 4: Trust Elements (Metrics + Reviews)
+    ===================================================================== */
+    .trust-section {
+      padding-block: var(--section-pad);
+      background-color: var(--walnut-05);
+      border-top: 1px solid var(--line);
+    }
+
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      border-top: 1px solid var(--ink);
+      border-bottom: 1px solid var(--line);
+      margin-bottom: clamp(64px, 7vw, 96px);
+    }
+
+    .metric-item {
+      padding: 36px 24px 36px 0;
+      border-right: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .metric-item:not(:first-child) {
+      padding-left: 28px;
+    }
+
+    .metric-item:last-child {
+      border-right: 0;
+      padding-right: 0;
+    }
+
+    .metric-value {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 3.2vw, 2.75rem);
+      font-weight: 500;
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+    }
+
+    .metric-label {
+      font-size: 0.9375rem;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .metric-note {
+      font-size: 0.8125rem;
+      font-weight: 300;
+      color: var(--walnut);
+      line-height: 1.55;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      column-gap: clamp(28px, 3.6vw, 56px);
+      row-gap: 48px;
+    }
+
+    .review-item {
+      display: flex;
+      flex-direction: column;
+      padding-top: 28px;
+      border-top: 1px solid var(--line);
+      height: 100%;
+    }
+
+    .review-space {
+      font-size: 0.8125rem;
+      color: var(--walnut);
+      margin-bottom: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .review-quote {
+      font-family: var(--font-serif);
+      font-size: clamp(1rem, 1.25vw, 1.09rem);
+      font-weight: 400;
+      line-height: 1.85;
+      color: var(--ink);
+      margin-bottom: 28px;
+      flex: 1;
+    }
+
+    .review-author {
+      padding-top: 16px;
+      border-top: 1px solid var(--line-55);
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .review-name {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .review-org {
+      font-size: 0.8125rem;
+      font-weight: 300;
+      color: var(--ink-68);
+    }
+
+    /* =====================================================================
+       Section 5: Inquiry CTA + Footer
+    ===================================================================== */
+    .contact-footer {
+      background-color: var(--ink);
+      color: var(--bg);
+      padding-top: var(--section-pad);
+      padding-bottom: 44px;
+    }
+
+    .contact-grid {
+      align-items: start;
+      row-gap: 56px;
+      padding-bottom: clamp(64px, 7vw, 96px);
+      border-bottom: 1px solid var(--line-28);
+    }
+
+    .contact-info {
+      grid-column: 1 / span 5;
+    }
+
+    .contact-title {
+      font-family: var(--font-serif);
+      font-weight: 500;
+      font-size: clamp(1.75rem, 3vw, 2.45rem);
+      line-height: 1.36;
+      letter-spacing: -0.025em;
+      color: var(--bg);
+      margin-top: 16px;
+      margin-bottom: 20px;
+      text-wrap: balance;
+    }
+
+    .contact-lead {
+      font-size: 0.95rem;
+      font-weight: 300;
+      line-height: 1.85;
+      color: var(--bg-78);
+      margin-bottom: 36px;
+      max-width: 44ch;
+    }
+
+    .contact-direct {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .btn-phone {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 50px;
+      padding: 0 24px;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-size: 0.9rem;
+      font-weight: 500;
+      white-space: nowrap;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn-phone:hover {
+      background-color: var(--line);
+    }
+
+    .btn-ghost-dark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 50px;
+      padding: 0 22px;
+      border: 1px solid var(--line-28);
+      color: var(--bg);
+      font-size: 0.875rem;
+      font-weight: 400;
+      white-space: nowrap;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .btn-ghost-dark:hover {
+      border-color: var(--bg);
+      background-color: rgba(247, 245, 240, 0.06);
+    }
+
+    .copy-feedback {
+      margin-top: 14px;
+      min-height: 22px;
+      font-size: 0.8125rem;
+      color: var(--line);
+    }
+
+    /* Minimal Hairline Inquiry Form */
+    .contact-form-wrap {
+      grid-column: 7 / span 6;
+    }
+
+    .inquiry-form {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: 28px;
+      row-gap: 28px;
+    }
+
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .form-field.full {
+      grid-column: 1 / -1;
+    }
+
+    .form-label {
+      font-size: 0.8125rem;
+      color: var(--line);
+      letter-spacing: 0.02em;
+    }
+
+    .form-input,
+    .form-select,
+    .form-textarea {
+      width: 100%;
+      background: transparent;
+      border: 0;
+      border-bottom: 1px solid var(--line-28);
+      padding: 12px 0;
+      font-size: 0.95rem;
+      color: var(--bg);
+      border-radius: 0;
+      transition: border-color 0.2s ease;
+    }
+
+    .form-input::placeholder,
+    .form-textarea::placeholder {
+      color: rgba(247, 245, 240, 0.36);
+    }
+
+    .form-input:focus,
+    .form-select:focus,
+    .form-textarea:focus {
+      outline: none;
+      border-bottom-color: var(--bg);
+    }
+
+    .form-select option {
+      background-color: var(--ink);
+      color: var(--bg);
+    }
+
+    .form-textarea {
+      resize: vertical;
+      min-height: 92px;
+      line-height: 1.65;
+    }
+
+    .form-error {
+      font-size: 0.8125rem;
+      color: var(--line);
+      min-height: 20px;
+    }
+
+    .form-submit-row {
+      grid-column: 1 / -1;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-top: 8px;
+    }
+
+    .btn-submit {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 52px;
+      padding: 0 32px;
+      background-color: var(--walnut);
+      color: var(--bg);
+      font-size: 0.9rem;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      white-space: nowrap;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn-submit:hover {
+      background-color: #806D5D;
+    }
+
+    .form-note {
+      font-size: 0.8rem;
+      color: var(--bg-60);
+    }
+
+    .form-success {
+      grid-column: 1 / -1;
+      padding: 24px 0;
+      border-top: 1px solid var(--line-28);
+      border-bottom: 1px solid var(--line-28);
+      display: none;
+    }
+
+    .form-success.is-visible {
+      display: block;
+    }
+
+    .form-success-title {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      font-weight: 500;
+      color: var(--bg);
+      margin-bottom: 8px;
+    }
+
+    .form-success-text {
+      font-size: 0.875rem;
+      font-weight: 300;
+      color: var(--bg-78);
+      line-height: 1.75;
+    }
+
+    .form-reset-btn {
+      margin-top: 16px;
+      font-size: 0.8125rem;
+      color: var(--line);
+      border-bottom: 1px solid var(--line-28);
+      padding-bottom: 2px;
+      min-height: 36px;
+    }
+
+    /* Footer */
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      column-gap: clamp(20px, 2.6vw, 40px);
+      row-gap: 36px;
+      padding-block: 52px 44px;
+    }
+
+    .footer-col-brand {
+      grid-column: 1 / span 3;
+    }
+
+    .footer-col-contact {
+      grid-column: 4 / span 3;
+    }
+
+    .footer-col-hours {
+      grid-column: 7 / span 3;
+    }
+
+    .footer-col-policy {
+      grid-column: 10 / span 3;
+    }
+
+    .footer-brand {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: var(--bg);
+      margin-bottom: 14px;
+    }
+
+    .footer-heading {
+      font-size: 0.8125rem;
+      font-weight: 500;
+      color: var(--bg);
+      margin-bottom: 14px;
+      letter-spacing: 0.02em;
+    }
+
+    .footer-text {
+      font-size: 0.84rem;
+      font-weight: 300;
+      line-height: 1.85;
+      color: var(--bg-60);
+    }
+
+    .footer-text a:hover {
+      color: var(--bg);
+    }
+
+    .footer-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-top: 28px;
+      border-top: 1px solid var(--line-16);
+      font-size: 0.8rem;
+      color: var(--bg-60);
+    }
+
+    .back-to-top {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 36px;
+      color: var(--line);
+      transition: color 0.2s ease, transform 0.2s var(--ease-calm);
+    }
+
+    .back-to-top:hover {
+      color: var(--bg);
+      transform: translateY(-2px);
+    }
+
+    /* =====================================================================
+       Responsive Breakpoints (Mobile-first integrity down to 390px)
+    ===================================================================== */
+    @media (max-width: 1024px) {
+      .hero-content {
+        grid-column: 1 / span 12;
+      }
+
+      .hero-aside {
+        grid-column: 1 / span 7;
+      }
+
+      .section-head-left,
+      .section-head-right {
+        grid-column: 1 / span 12;
+      }
+
+      .joinery-caption,
+      .joinery-diagram {
+        grid-column: 1 / span 12;
+      }
+
+      .metrics-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .metric-item {
+        padding: 28px 20px 28px 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .metric-item:nth-child(2n) {
+        border-right: 0;
+        padding-left: 24px;
+        padding-right: 0;
+      }
+
+      .metric-item:nth-child(2n + 1) {
+        padding-left: 0;
+      }
+
+      .metric-item:nth-child(3),
+      .metric-item:nth-child(4) {
+        border-bottom: 0;
+      }
+
+      .reviews-grid {
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+        row-gap: 40px;
+      }
+
+      .contact-info,
+      .contact-form-wrap {
+        grid-column: 1 / span 12;
+      }
+
+      .footer-col-brand,
+      .footer-col-contact,
+      .footer-col-hours,
+      .footer-col-policy {
+        grid-column: span 6;
+      }
+    }
+
+    @media (max-width: 768px) {
+      :root {
+        --header-h: 64px;
+        --section-pad: 80px;
+      }
+
+      .nav-links,
+      .nav-cta {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .hero-aside {
+        grid-column: 1 / span 12;
+      }
+
+      .values-grid {
+        grid-template-columns: 1fr;
+        row-gap: 40px;
+      }
+
+      .collection-grid {
+        grid-template-columns: 1fr;
+        row-gap: 56px;
+      }
+
+      .inquiry-form {
+        grid-template-columns: 1fr;
+        row-gap: 22px;
+      }
+
+      .footer-col-brand,
+      .footer-col-contact,
+      .footer-col-hours,
+      .footer-col-policy {
+        grid-column: 1 / span 12;
+      }
+
+      .spec-row {
+        grid-template-columns: 82px minmax(0, 1fr);
+        gap: 12px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero-actions {
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 14px;
+      }
+
+      .btn-primary-light,
+      .btn-phone,
+      .btn-ghost-dark,
+      .btn-submit {
+        width: 100%;
+      }
+
+      .btn-link-light {
+        justify-content: center;
+        border-bottom-color: transparent;
+      }
+
+      .metrics-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .metric-item {
+        padding: 24px 14px 24px 0;
+      }
+
+      .metric-item:nth-child(2n) {
+        padding-left: 16px;
+      }
+
+      .metric-value {
+        font-size: 1.75rem;
+      }
+
+      .contact-direct {
+        flex-direction: column;
+        align-items: stretch;
+      }
+    }
+
+    /* Reduced Motion Support */
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+
+      * {
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Fixed Top Navigation Bar -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#top" class="brand" aria-label="신도가구 홈">신도가구</a>
+
+      <nav class="nav-links" aria-label="주요 메뉴">
+        <a href="#values" class="nav-link">브랜드 원칙</a>
+        <a href="#collection" class="nav-link">컬렉션</a>
+        <a href="#trust" class="nav-link">납품 사례</a>
+        <a href="#contact" class="nav-link">쇼룸 안내</a>
+      </nav>
+
+      <div class="header-action">
+        <a href="#contact" class="nav-cta">상담 예약</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="메뉴 열기"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <svg id="menuIconOpen" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="17" x2="21" y2="17" />
+          </svg>
+          <svg id="menuIconClose" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" aria-hidden="true" style="display:none;">
+            <line x1="5" y1="5" x2="19" y2="19" />
+            <line x1="19" y1="5" x2="5" y2="19" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Dropdown Navigation -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <ul class="mobile-menu-list">
+      <li><a href="#values">브랜드 원칙 <span aria-hidden="true">01</span></a></li>
+      <li><a href="#collection">컬렉션 및 맞춤 제작 <span aria-hidden="true">02</span></a></li>
+      <li><a href="#trust">납품 사례 및 신뢰 기준 <span aria-hidden="true">03</span></a></li>
+      <li><a href="#contact">쇼룸 및 오시는 길 <span aria-hidden="true">04</span></a></li>
+    </ul>
+    <a href="#contact" class="mobile-menu-cta">상담 및 쇼룸 예약</a>
+  </div>
+
+  <main id="top">
+    <!-- =================================================================
+         1. HERO SECTION
+    ================================================================== -->
+    <section class="hero" aria-label="신도가구 메인 소개">
+      <!-- Architectural Elevation & Light Plane Inline SVG -->
+      <div class="hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" fill="none">
+          <defs>
+            <linearGradient id="sunPlane" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#F7F5F0" stop-opacity="0.09" />
+              <stop offset="100%" stop-color="#6E5D4F" stop-opacity="0.0" />
+            </linearGradient>
+            <linearGradient id="walnutBlock" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#6E5D4F" stop-opacity="0.24" />
+              <stop offset="100%" stop-color="#1E1C1A" stop-opacity="0.0" />
+            </linearGradient>
+            <linearGradient id="timberSurface" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#CFCAC2" stop-opacity="0.16" />
+              <stop offset="50%" stop-color="#6E5D4F" stop-opacity="0.28" />
+              <stop offset="100%" stop-color="#CFCAC2" stop-opacity="0.08" />
+            </linearGradient>
+          </defs>
+
+          <!-- Vertical Architectural Grid Datum Lines -->
+          <line x1="120" y1="0" x2="120" y2="900" stroke="#CFCAC2" stroke-opacity="0.06" stroke-width="1" />
+          <line x1="560" y1="0" x2="560" y2="900" stroke="#CFCAC2" stroke-opacity="0.06" stroke-width="1" />
+          <line x1="940" y1="0" x2="940" y2="900" stroke="#CFCAC2" stroke-opacity="0.09" stroke-width="1" />
+          <line x1="1260" y1="0" x2="1260" y2="900" stroke="#CFCAC2" stroke-opacity="0.07" stroke-width="1" />
+
+          <!-- Subtle Diagonal Sunlight Volume -->
+          <polygon points="940,0 1440,0 1440,680 760,900" fill="url(#sunPlane)" />
+
+          <!-- Quiet Horizon Floor Line -->
+          <line x1="0" y1="680" x2="1440" y2="680" stroke="#CFCAC2" stroke-opacity="0.14" stroke-width="1" />
+
+          <!-- Right-side Architectural Solid Timber Table Elevation Silhouette -->
+          <g opacity="0.72" transform="translate(860, 290)">
+            <!-- Vertical Wall Louvers / Shadow Planes -->
+            <rect x="80" y="-140" width="380" height="530" fill="url(#walnutBlock)" />
+            <line x1="80" y1="-140" x2="80" y2="390" stroke="#CFCAC2" stroke-opacity="0.18" stroke-width="1" />
+            <line x1="156" y1="-140" x2="156" y2="390" stroke="#CFCAC2" stroke-opacity="0.07" stroke-width="1" />
+            <line x1="232" y1="-140" x2="232" y2="390" stroke="#CFCAC2" stroke-opacity="0.07" stroke-width="1" />
+            <line x1="308" y1="-140" x2="308" y2="390" stroke="#CFCAC2" stroke-opacity="0.07" stroke-width="1" />
+            <line x1="384" y1="-140" x2="384" y2="390" stroke="#CFCAC2" stroke-opacity="0.07" stroke-width="1" />
+            <line x1="460" y1="-140" x2="460" y2="390" stroke="#CFCAC2" stroke-opacity="0.18" stroke-width="1" />
+
+            <!-- Architectural Pendant Light Line -->
+            <line x1="270" y1="-290" x2="270" y2="108" stroke="#CFCAC2" stroke-opacity="0.28" stroke-width="1" />
+            <line x1="196" y1="108" x2="344" y2="108" stroke="#F7F5F0" stroke-opacity="0.34" stroke-width="2" />
+            <ellipse cx="270" cy="112" rx="120" ry="18" fill="#F7F5F0" fill-opacity="0.04" />
+
+            <!-- Solid Wood Dining Table Tabletop Elevation -->
+            <rect x="20" y="218" width="490" height="18" fill="url(#timberSurface)" stroke="#CFCAC2" stroke-opacity="0.42" stroke-width="1" />
+            <!-- Apron Beam -->
+            <rect x="86" y="236" width="358" height="22" stroke="#CFCAC2" stroke-opacity="0.22" stroke-width="1" />
+            <!-- Architectural Leg Columns (Left & Right) -->
+            <line x1="110" y1="236" x2="102" y2="390" stroke="#CFCAC2" stroke-opacity="0.42" stroke-width="1.25" />
+            <line x1="138" y1="236" x2="132" y2="390" stroke="#CFCAC2" stroke-opacity="0.24" stroke-width="1" />
+            <line x1="420" y1="236" x2="428" y2="390" stroke="#CFCAC2" stroke-opacity="0.42" stroke-width="1.25" />
+            <line x1="392" y1="236" x2="398" y2="390" stroke="#CFCAC2" stroke-opacity="0.24" stroke-width="1" />
+
+            <!-- Minimal Side Chair Contour Line (Left) -->
+            <path d="M188 188 L194 274 L250 274 L254 390 M194 274 L190 390" stroke="#CFCAC2" stroke-opacity="0.28" stroke-width="1" />
+            <!-- Minimal Side Chair Contour Line (Right) -->
+            <path d="M352 188 L346 274 L290 274 L286 390 M346 274 L350 390" stroke="#CFCAC2" stroke-opacity="0.28" stroke-width="1" />
+
+            <!-- Architectural Dimension Line -->
+            <line x1="20" y1="196" x2="510" y2="196" stroke="#CFCAC2" stroke-opacity="0.2" stroke-width="0.75" stroke-dasharray="3 5" />
+            <line x1="20" y1="190" x2="20" y2="202" stroke="#CFCAC2" stroke-opacity="0.28" stroke-width="0.75" />
+            <line x1="510" y1="190" x2="510" y2="202" stroke="#CFCAC2" stroke-opacity="0.28" stroke-width="0.75" />
+            <text x="265" y="186" text-anchor="middle" fill="#CFCAC2" fill-opacity="0.38" font-family="Noto Sans KR, sans-serif" font-size="11" letter-spacing="1.2">W 2200 × D 950 × H 740</text>
+          </g>
+        </svg>
+      </div>
+
+      <div class="hero-body">
+        <div class="container">
+          <div class="grid-12 hero-grid">
+            <div class="hero-content">
+              <div class="hero-meta reveal is-visible">
+                <span>서울 성수 쇼룸</span>
+                <span aria-hidden="true">·</span>
+                <span>국내 자체 공방 제작</span>
+                <span aria-hidden="true">·</span>
+                <span class="tabular">Since 1998</span>
+              </div>
+
+              <h1 class="hero-title reveal is-visible reveal-delay-1">
+                시간이 머물수록<br />깊어지는 가구의 질서
+              </h1>
+
+              <p class="hero-sub reveal is-visible reveal-delay-2">
+                신도가구는 북미산 화이트오크와 월넛 원목을 엄선해, 과잉된 장식을 덜어내고 건축적 비례와 보이지 않는 짜임으로 완성합니다.
+              </p>
+
+              <div class="hero-actions reveal is-visible reveal-delay-3">
+                <a href="#collection" class="btn-primary-light">
+                  <span>컬렉션 및 문의</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" aria-hidden="true">
+                    <line x1="4" y1="12" x2="20" y2="12" />
+                    <polyline points="14 6 20 12 14 18" />
+                  </svg>
+                </a>
+                <a href="#values" class="btn-link-light">브랜드 원칙 보기</a>
+              </div>
+            </div>
+
+            <aside class="hero-aside reveal is-visible reveal-delay-3" aria-label="주요 제작 기준">
+              <div class="hero-spec-list">
+                <div class="hero-spec-row">
+                  <span>주력 수종</span>
+                  <strong>화이트오크 · 블랙월넛</strong>
+                </div>
+                <div class="hero-spec-row">
+                  <span>건조 함수율</span>
+                  <strong class="tabular">8–10% 정밀 건조</strong>
+                </div>
+                <div class="hero-spec-row">
+                  <span>구조부 보증</span>
+                  <strong class="tabular">10년 무상 A/S</strong>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-footer">
+        <div class="container">
+          <div class="hero-footer-inner">
+            <div class="hero-domains">
+              <span>리빙</span>
+              <span aria-hidden="true">·</span>
+              <span>다이닝</span>
+              <span aria-hidden="true">·</span>
+              <span>워크스페이스</span>
+              <span aria-hidden="true">·</span>
+              <span>공간 맞춤 제작</span>
+            </div>
+            <a href="#values" class="scroll-cue">
+              <span>아래로 탐색</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" aria-hidden="true">
+                <line x1="12" y1="4" x2="12" y2="20" />
+                <polyline points="6 14 12 20 18 14" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         2. CORE VALUES (3 Principles)
+    ================================================================== -->
+    <section class="values-section" id="values" aria-labelledby="valuesTitle">
+      <div class="container">
+        <div class="grid-12 section-head">
+          <div class="section-head-left reveal">
+            <span class="kicker">01. 브랜드 원칙</span>
+          </div>
+          <div class="section-head-right reveal reveal-delay-1">
+            <h2 class="section-title" id="valuesTitle">신도가구가 지켜온 세 가지 기준</h2>
+            <p class="section-lead">
+              유행을 좇는 형태 대신, 10년 뒤에도 흔들림 없는 구조와 만졌을 때 전해지는 원목 본연의 온도에 집중합니다.
+            </p>
+          </div>
+        </div>
+
+        <div class="values-grid">
+          <!-- Principle 01 -->
+          <article class="value-item reveal">
+            <div class="value-top">
+              <span class="value-index tabular">01</span>
+              <svg class="value-icon" width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">
+                <circle cx="14" cy="14" r="10.5" />
+                <circle cx="14" cy="14" r="6.5" />
+                <circle cx="14" cy="14" r="2.5" />
+                <line x1="14" y1="14" x2="21.5" y2="6.5" />
+              </svg>
+            </div>
+            <h3 class="value-title">엄선된 천연 원목과 소재</h3>
+            <p class="value-desc">
+              북미산 FAS 최고 등급 화이트오크와 블랙월넛을 직접 선별해, 국내 사계절 습도 변화에 대비한 함수율 8~10%의 정밀 건조 과정을 거칩니다. 피부에 닿는 마감재는 유해물질이 없는 식물성 천연 오일만을 사용합니다.
+            </p>
+            <div class="value-meta">
+              <span>FAS 등급 원목</span>
+              <span aria-hidden="true">·</span>
+              <span>천연 오일 마감</span>
+            </div>
+          </article>
+
+          <!-- Principle 02 -->
+          <article class="value-item reveal reveal-delay-1">
+            <div class="value-top">
+              <span class="value-index tabular">02</span>
+              <svg class="value-icon" width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">
+                <rect x="3" y="8" width="22" height="6" />
+                <path d="M9 14 V23 H19 V14" />
+                <line x1="12" y1="10" x2="16" y2="10" />
+                <line x1="12" y1="14" x2="12" y2="19" />
+                <line x1="16" y1="14" x2="16" y2="19" />
+              </svg>
+            </div>
+            <h3 class="value-title">눈에 보이지 않는 구조와 마감</h3>
+            <p class="value-desc">
+              겉면의 나사와 철물 노출을 최소화하고, 하중을 분산시키는 전통 장부맞춤과 도브테일 결구 방식을 적용합니다. 시선이 닿지 않는 하단 에이프런과 서랍 내부, 손이 스치는 모서리의 곡률까지 숙련 목수가 수작업으로 정리합니다.
+            </p>
+            <div class="value-meta">
+              <span>전통 장부맞춤</span>
+              <span aria-hidden="true">·</span>
+              <span>수작업 모서리 가공</span>
+            </div>
+          </article>
+
+          <!-- Principle 03 -->
+          <article class="value-item reveal reveal-delay-2">
+            <div class="value-top">
+              <span class="value-index tabular">03</span>
+              <svg class="value-icon" width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">
+                <rect x="4" y="4" width="20" height="20" />
+                <line x1="4" y1="15" x2="24" y2="15" />
+                <line x1="15" y1="4" x2="15" y2="24" />
+              </svg>
+            </div>
+            <h3 class="value-title">공간과 함께 나이 드는 디자인</h3>
+            <p class="value-desc">
+              과한 장식 요소 없이 건축의 수평선과 수직선을 닮은 절제된 비례로 설계합니다. 햇빛과 손길에 따라 원목의 색조가 깊어지는 과정을 존중하며, 오랜 사용 뒤에도 표면 샌딩과 재오일링으로 새것처럼 이어 쓸 수 있습니다.
+            </p>
+            <div class="value-meta">
+              <span>건축적 비례 설계</span>
+              <span aria-hidden="true">·</span>
+              <span>리피니싱 케어 지원</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Architectural Joinery Cross-Section Plate -->
+        <div class="joinery-plate reveal">
+          <div class="joinery-caption">
+            <span class="kicker">공방 제작 단면</span>
+            <h3 class="joinery-caption-title">목재 수축을 흡수하는 장부결구 구조</h3>
+            <p class="joinery-caption-text">
+              통원목 천판은 계절에 따라 미세하게 호흡합니다. 천판과 하부 프레임을 완전히 고정하지 않고 유동 슬롯으로 결속해 휨과 갈라짐을 예방합니다.
+            </p>
+          </div>
+          <div class="joinery-diagram">
+            <svg viewBox="0 0 760 156" fill="none" aria-label="천판과 다리 프레임의 장부맞춤 구조 단면도">
+              <!-- Guide lines -->
+              <line x1="0" y1="42" x2="760" y2="42" stroke="#CFCAC2" stroke-width="0.75" stroke-dasharray="4 4" />
+              <line x1="0" y1="138" x2="760" y2="138" stroke="#CFCAC2" stroke-width="0.75" />
+
+              <!-- Tabletop Cross-Section -->
+              <rect x="30" y="18" width="440" height="24" fill="#6E5D4F" fill-opacity="0.14" stroke="#1E1C1A" stroke-width="1.25" />
+              <!-- Subtle wood grain hatches -->
+              <line x1="48" y1="25" x2="176" y2="25" stroke="#6E5D4F" stroke-opacity="0.45" stroke-width="0.75" />
+              <line x1="196" y1="33" x2="348" y2="33" stroke="#6E5D4F" stroke-opacity="0.45" stroke-width="0.75" />
+              <line x1="364" y1="26" x2="452" y2="26" stroke="#6E5D4F" stroke-opacity="0.45" stroke-width="0.75" />
+
+              <!-- Chamfered edge highlight -->
+              <polyline points="470,18 456,42" stroke="#1E1C1A" stroke-width="1" />
+
+              <!-- Apron Rail -->
+              <rect x="116" y="42" width="290" height="32" fill="#F7F5F0" stroke="#1E1C1A" stroke-width="1.25" />
+              <!-- Floating Expansion Slot Key -->
+              <rect x="242" y="42" width="38" height="10" fill="#6E5D4F" fill-opacity="0.28" stroke="#1E1C1A" stroke-width="1" />
+
+              <!-- Angled Leg with Mortise & Tenon -->
+              <polygon points="116,42 152,42 138,138 100,138" fill="#6E5D4F" fill-opacity="0.1" stroke="#1E1C1A" stroke-width="1.25" />
+              <rect x="128" y="48" width="18" height="18" stroke="#6E5D4F" stroke-width="1" stroke-dasharray="2 2" />
+
+              <!-- Callout lines & clean Korean labels -->
+              <line x1="490" y1="30" x2="538" y2="30" stroke="#6E5D4F" stroke-width="0.9" />
+              <circle cx="490" cy="30" r="2.2" fill="#6E5D4F" />
+              <text x="548" y="34" fill="#1E1C1A" font-family="Noto Sans KR, sans-serif" font-size="12">통원목 천판 · 두께 32mm</text>
+
+              <line x1="406" y1="58" x2="538" y2="74" stroke="#6E5D4F" stroke-width="0.9" />
+              <circle cx="406" cy="58" r="2.2" fill="#6E5D4F" />
+              <text x="548" y="78" fill="#1E1C1A" font-family="Noto Sans KR, sans-serif" font-size="12">수축 흡수 유동 결구 슬롯</text>
+
+              <line x1="145" y1="112" x2="538" y2="118" stroke="#6E5D4F" stroke-width="0.9" />
+              <circle cx="145" cy="112" r="2.2" fill="#6E5D4F" />
+              <text x="548" y="122" fill="#1E1C1A" font-family="Noto Sans KR, sans-serif" font-size="12">전통 장부맞춤 · 경사각 4°</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         3. COLLECTION & BESPOKE SERVICES
+    ================================================================== -->
+    <section class="collection-section" id="collection" aria-labelledby="collectionTitle">
+      <div class="container">
+        <div class="grid-12 section-head" style="margin-bottom: 12px;">
+          <div class="section-head-left reveal">
+            <span class="kicker">02. 컬렉션 및 맞춤 제작</span>
+          </div>
+          <div class="section-head-right reveal reveal-delay-1">
+            <h2 class="section-title" id="collectionTitle">공간의 밀도를 결정짓는 네 가지 영역</h2>
+            <p class="section-lead">
+              거실과 다이닝, 서재와 상업 공간까지. 각 공간의 동선과 채광을 고려한 표준 컬렉션과 실측 기반 오더메이드 제작을 함께 제안합니다.
+            </p>
+            <div class="filter-bar" role="tablist" aria-label="컬렉션 분류 필터">
+              <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">전체 보기</button>
+              <button type="button" class="filter-btn" data-filter="living" role="tab" aria-selected="false">리빙</button>
+              <button type="button" class="filter-btn" data-filter="dining" role="tab" aria-selected="false">다이닝</button>
+              <button type="button" class="filter-btn" data-filter="workspace" role="tab" aria-selected="false">워크스페이스</button>
+              <button type="button" class="filter-btn" data-filter="bespoke" role="tab" aria-selected="false">맞춤 제작</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="collection-grid" id="collectionGrid">
+          <!-- 01. Living -->
+          <article class="collection-card reveal" data-category="living">
+            <div class="collection-frame">
+              <svg viewBox="0 0 640 480" fill="none" aria-label="리빙 모듈 로우 소파와 플린스 테이블 입면 그래픽">
+                <!-- Architectural Grid Rules -->
+                <line x1="64" y1="64" x2="576" y2="64" stroke="#CFCAC2" stroke-width="0.75" />
+                <line x1="64" y1="364" x2="576" y2="364" stroke="#1E1C1A" stroke-opacity="0.35" stroke-width="1" />
+                <line x1="160" y1="64" x2="160" y2="364" stroke="#CFCAC2" stroke-opacity="0.45" stroke-width="0.75" />
+                <line x1="480" y1="64" x2="480" y2="364" stroke="#CFCAC2" stroke-opacity="0.45" stroke-width="0.75" />
+
+                <!-- Soft Architectural Window Shadow -->
+                <polygon points="160,64 360,64 300,364 110,364" fill="#6E5D4F" fill-opacity="0.06" />
+
+                <!-- Wall Frame Artwork Outline -->
+                <rect x="206" y="102" width="132" height="92" stroke="#6E5D4F" stroke-opacity="0.5" stroke-width="1" />
+                <line x1="226" y1="122" x2="318" y2="174" stroke="#CFCAC2" stroke-width="0.9" />
+
+                <!-- Low Modular Linen Sofa Elevation -->
+                <!-- Walnut Base Platform -->
+                <rect x="96" y="314" width="448" height="18" fill="#6E5D4F" fill-opacity="0.42" stroke="#1E1C1A" stroke-width="1.2" />
+                <!-- Legs -->
+                <rect x="116" y="332" width="14" height="32" fill="#1E1C1A" fill-opacity="0.82" />
+                <rect x="510" y="332" width="14" height="32" fill="#1E1C1A" fill-opacity="0.82" />
+                <!-- Backrest Cushions -->
+                <rect x="116" y="220" width="194" height="62" fill="#F7F5F0" stroke="#1E1C1A" stroke-width="1.2" />
+                <rect x="310" y="220" width="194" height="62" fill="#F7F5F0" stroke="#1E1C1A" stroke-width="1.2" />
+                <!-- Armrests -->
+                <rect x="96" y="246" width="24" height="68" fill="#CFCAC2" fill-opacity="0.35" stroke="#1E1C1A" stroke-width="1.2" />
+                <rect x="520" y="246" width="24" height="68" fill="#CFCAC2" fill-opacity="0.35" stroke="#1E1C1A" stroke-width="1.2" />
+                <!-- Seat Cushions -->
+                <rect x="120" y="282" width="190" height="32" fill="#F7F5F0" stroke="#1E1C1A" stroke-width="1.2" />
+                <rect x="310" y="282" width="210" height="32" fill="#F7F5F0" stroke="#1E1C1A" stroke-width="1.2" />
+
+                <!-- Solid Walnut Plinth Low Table (Foreground) -->
+                <rect x="206" y="336" width="228" height="14" fill="#6E5D4F" fill-opacity="0.72" stroke="#1E1C1A" stroke-width="1.2" />
+                <rect x="242" y="350" width="156" height="14" fill="#6E5D4F" fill-opacity="0.45" stroke="#1E1C1A" stroke-width="1.1" />
+
+                <!-- Minimal Dimension Annotations -->
+                <line x1="96" y1="398" x2="544" y2="398" stroke="#6E5D4F" stroke-width="0.85" />
+                <line x1="96" y1="391" x2="96" y2="405" stroke="#6E5D4F" stroke-width="0.85" />
+                <line x1="544" y1="391" x2="544" y2="405" stroke="#6E5D4F" stroke-width="0.85" />
+                <text x="320" y="422" text-anchor="middle" fill="#6E5D4F" font-family="Noto Sans KR, sans-serif" font-size="11.5" letter-spacing="1">ELEVATION · W 2800 × D 960 × H 680</text>
+              </svg>
+            </div>
+            <div class="collection-meta-row">
+              <span>리빙 · 소파 및 테이블</span>
+              <span class="tabular">Series 01</span>
+            </div>
+            <h3 class="collection-title">모듈 로우 소파 &amp; 플린스 테이블</h3>
+            <p class="collection-desc">
+              낮은 비례로 거실의 시야를 열어주는 모듈형 소파와, 두꺼운 블랙월넛 원목 받침이 묵직하게 중심을 잡는 플린스 테이블의 조합입니다. 커버링은 전체 분리 세탁이 가능하며 공간 크기에 맞춰 모듈을 구성할 수 있습니다.
+            </p>
+            <div class="spec-table">
+              <div class="spec-row">
+                <span class="spec-label">주요 소재</span>
+                <span class="spec-value">북미산 블랙월넛 원목 · 벨기에 고밀도 리넨 패브릭</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-label">표준 규격</span>
+                <span class="spec-value tabular">소파 W 2800 × D 960 × H 680 mm</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-label">제작 특징</span>
+                <span class="spec-value">고탄성 HR 폼 3중 적층 · 주문 후 4~5주 소요</span>
+              </div>
+            </div>
+            <button type="button" class="collection-action" data-inquire="리빙 (소파·테이블)">
+              <span>리빙 컬렉션 문의하기</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" aria-hidden="true">
+                <line x1="4" y1="12" x2="20" y2="12" />
+                <polyline points="14 6 20 12 14 18" />
+              </svg>
+            </button>
+          </article>
+
+          <!-- 02. Dining -->
+          <article class="collection-card reveal reveal-delay-1" data-category="dining">
+            <div class="collection-frame">
+              <svg viewBox="0 0 640 480" fill="none" aria-label="다이닝 솔리드 식탁과 암체어 입면 그래픽">
+                <!-- Architectural Datum Lines -->
+                <line x1="64" y1="64" x2="576" y2="64" stroke="#CFCAC2" stroke-width="0.75" />
+                <line x1="64" y1="364" x2="576" y2="364" stroke="#1E1C1A" stroke-opacity="0.35" stroke-width="1" />
+
+                <!-- Pendant Light Suspension -->
+                <line x1="320" y1="64" x2="320" y2="152" stroke="#6E5D4F" stroke-width="1" />
+                <path d="M236 164 L404 164 L390 152 L250 152 Z" fill="#1E1C1A" fill-opacity="0.88" />
+                <polygon points="242,164 398,164 490,364 150,364" fill="#6E5D4F" fill-opacity="0.06" />
+
+                <!-- Solid Oak Dining Table Elevation -->
+                <rect x="130" y="256" width="380" height="16" fill="#6E5D4F" fill-opacity="0.32" stroke="#1E1C1A" stroke-width="1.25" />
+                <!-- Beveled edge underside line -->
+                <line x1="142" y1="272" x2="498" y2="272" stroke="#1E1C1A" stroke-width="0.9" />
+                <!-- Recessed Apron -->
+                <rect x="176" y="272" width="288" height="18" fill="#F7F5F0" stroke="#1E1C1A" stroke-width="1.1" />
+                <!-- Sculptural Tapered Legs -->
+                <polygon points="168,272 192,272 184,364 160,364" fill="#6E5D4F" fill-opacity="0.22" stroke="#1E1C1A" stroke-width="1.2" />
+                <polygon points="448,272 472,272 480,364 456,364" fill="#6E5D4F" fill-opacity="0.22" stroke="#1E1C1A" stroke-width="1.2" />
+
+                <!-- Dining Chair Left -->
+                <g transform="translate(208, 224)">
+                  <path d="M4 12 C28 0 64 0 88 12" stroke="#1E1C1A" stroke-width="2" fill="none" />
+                  <rect x="12" y="64" width="68" height="10" fill="#CFCAC2" fill-opacity="0.45" stroke="#1E1C1A" stroke-width="1.15" />
+                  <line x1="16" y1="10" x2="18" y2="140" stroke="#1E1C1A" stroke-width="1.2" />
+                  <line x1="76" y1="10" x2="74" y2="140" stroke="#1E1C1A" stroke-width="1.2" />
+                  <line x1="30" y1="74" x2="26" y2="140" stroke="#6E5D4F" stroke-width="1" />
+                  <line x1="62" y1="74" x2="66" y2="140" stroke="#6E5D4F" stroke-width="1" />
+                </g>
+
+                <!-- Dining Chair Right -->
+                <g transform="translate(340, 224)">
+                  <path d="M4 12 C28 0 64 0 88 12" stroke="#1E1C1A" stroke-width="2" fill="none" />
+                  <rect x="12" y="64" width="68" height="10" fill="#CFCAC2" fill-opacity="0.45" stroke="#1E1C1A" stroke-width="1.15" />
+                  <line x1="16" y1="10" x2="18" y2="140" stroke="#1E1C1A" stroke-width="1.2" />
+                  <line x1="76" y1="10" x2="74" y2="140" stroke="#1E1C1A" stroke-width="1.2" />
+                  <line x1="30" y1="74" x2="26" y2="140" stroke="#6E5D4F" stroke-width="1" />
+                  <line x1="62" y1="74" x2="66" y2="140" stroke="#6E5D4F" stroke-width="1" />
+                </g>
+
+                <!-- Minimal Dimension Annotations -->
+                <line x1="130" y1="398" x2="510" y2="398" stroke="#6E5D4F" stroke-width="0.85" />
+                <line x1="130" y1="391" x2="130" y2="405" stroke="#6E5D4F" stroke-width="0.85" />
+                <line x1="510" y1="391" x2="510" y2="405" stroke="#6E5D4F" stroke-width="0.85" />
+                <text x="320" y="422" text-anchor="middle" fill="#6E5D4F" font-family="Noto Sans KR, sans-serif" font-size="11.5" letter-spacing="1">ELEVATION · W 2200 × D 950 × H 740</text>
+              </svg>
+            </div>
+            <div class="collection-meta-row">
+              <span>다이닝 · 식탁 및 체어</span>
+              <span class="tabular">Series 02</span>
+            </div>
+            <h3 class="collection-title">아키텍트 솔리드 식탁 &amp; 암체어</h3>
+            <p class="collection-desc">
+              빛을 부드럽게 받아내는 빗각 엣지의 통원목 식탁과 장시간 앉아도 편안하도록 등받이 곡률을 스팀 벤딩으로 빚은 다이닝 체어입니다. 4인부터 8인용까지 생활 반경에 맞게 폭을 선택할 수 있습니다.
+            </p>
+            <div class="spec-table">
+              <div class="spec-row">
+                <span class="spec-label">주요 소재</span>
+                <span class="spec-value">화이트오크 통원목 집성 · 식물성 하드왁스 오일</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-label">표준 규격</span>
+                <span class="spec-value tabular">식탁 W 2200 × D 950 × H 740 mm (6~8인용)</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-label">제작 특징</span>
+                <span class="spec-value">수축 방지 유동 슬롯 · 주문 후 4주 소요</span>
+              </div>
+            </div>
+            <button type="button" class="collection-action" data-inquire="다이닝 (식탁·체어)">
+              <span>다이닝 컬렉션 문의하기</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" aria-hidden="true">
+                <line x1="4" y1="12" x2="20" y2="12" />
+                <polyline points="14 6 20 12 14 18" />
+              </svg>
+            </button>
+          </article>
+
+          <!-- 03. Workspace -->
+          <article class="collection-card reveal" data-category="workspace">
+            <div class="collection-frame">
+              <svg viewBox="0 0 640 480" fill="none" aria-label="워크스페이스 데스크와 수납 크레덴자 입면 그래픽">
+                <!-- Architectural Datum Lines -->
+                <line x1="64" y1="64" x2="576" y2="64" stroke="#CFCAC2" stroke-width="0.75" />
+                <line x1="64" y1="364" x2="576" y2="364" stroke="#1E1C1A" stroke-opacity="0.35" stroke-width="1" />
+
+                <!-- Floating Architectural Wall Shelf -->
+                <rect x="112" y="138" width="268" height="10" fill="#6E5D4F" fill-opacity="0.4" stroke="#1E1C1A" stroke-width="1.15" />
+                <!-- Minimal Book Silhouettes -->
+                <rect x="134" y="102" width="12" height="36" stroke="#1E1C1A" stroke-opacity="0.45" stroke-width="1" />
+                <rect x="150" y="108" width="10" height="30" stroke="#1E1C1A" stroke-opacity="0.45" stroke-width="1" />
+                <rect x="164" y="98" width="14" height="40" fill="#6E5D4F" fill-opacity="0.18" stroke="#1E1C1A" stroke-opacity="0.55" stroke-width="1" />
+                <rect x="330" y="114" width="32" height="24" stroke="#6E5D4F" stroke-width="1" />
+
+                <!-- Solid Desk Elevation (Left-Center) -->
+                <rect x="108" y="252" width="288" height="16" fill="#6E5D4F" fill-opacity="0.52" stroke="#1E1C1A" stroke-width="1.25" />
+                <!-- Recessed Drawer Block -->
+                <rect x="130" y="268" width="140" height="24" fill="#F7F5F0" stroke="#1E1C1A" stroke-width="1.15" />
+                <line x1="186" y1="280" x2="214" y2="280" stroke="#1E1C1A" stroke-width="1.5" />
+                <!-- Architectural Steel-Timber Frame Legs -->
+                <rect x="122" y="268" width="10" height="96" fill="#1E1C1A" fill-opacity="0.82" />
+                <rect x="372" y="268" width="10" height="96" fill="#1E1C1A" fill-opacity="0.82" />
+
+                <!-- Minimal Desk Lamp -->
+                <line x1="340" y1="252" x2="340" y2="206" stroke="#1E1C1A" stroke-width="1.4" />
+                <line x1="322" y1="206" x2="358" y2="206" stroke="#1E1C1A" stroke-width="2" />
+
+                <!-- Vertical Fluted Credenza Cabinet (Right) -->
+                <rect x="424" y="220" width="112" height="122" fill="#F7F5F0" stroke="#1E1C1A" stroke-width="1.25" />
+                <!-- Slatted Wood Door Lines -->
+                <line x1="440" y1="220" x2="440" y2="342" stroke="#6E5D4F" stroke-opacity="0.5" stroke-width="0.9" />
+                <line x1="456" y1="220" x2="456" y2="342" stroke="#6E5D4F" stroke-opacity="0.5" stroke-width="0.9" />
+                <line x1="472" y1="220" x2="472" y2="342" stroke="#6E5D4F" stroke-opacity="0.5" stroke-width="0.9" />
+                <line x1="480" y1="220" x2="480" y2="342" stroke="#1E1C1A" stroke-width="1.15" />
+                <line x1="496" y1="220" x2="496" y2="342" stroke="#6E5D4F" stroke-opacity="0.5" stroke-width="0.9" />
+                <line x1="512" y1="220" x2="512" y2="342" stroke="#6E5D4F" stroke-opacity="0.5" stroke-width="0.9" />
+                <line x1="528" y1="220" x2="528" y2="342" stroke="#6E5D4F" stroke-opacity="0.5" stroke-width="0.9" />
+                <!-- Plinth Feet -->
+                <line x1="436" y1="342" x2="436" y2="364" stroke="#1E1C1A" stroke-width="2" />
+                <line x1="524" y1="342" x2="524" y2="364" stroke="#1E1C1A" stroke-width="2" />
+
+                <!-- Minimal Dimension Annotations -->
+                <line x1="108" y1="398" x2="536" y2="398" stroke="#6E5D4F" stroke-width="0.85" />
+                <line x1="108" y1="391" x2="108" y2="405" stroke="#6E5D4F" stroke-width="0.85" />
+                <line x1="396" y1="391" x2="396" y2="405" stroke="#6E5D4F" stroke-width="0.85" />
+                <line x1="536" y1="391" x2="536" y2="405" stroke="#6E5D4F" stroke-width="0.85" />
+                <text x="322" y="422" text-anchor="middle" fill="#6E5D4F" font-family="Noto Sans KR, sans-serif" font-size="11.5" letter-spacing="1">DESK W 1800 · CREDENZA W 900</text>
+              </svg>
+            </div>
+            <div class="collection-meta-row">
+              <span>워크스페이스 · 데스크 및 수납장</span>
+              <span class="tabular">Series 03</span>
+            </div>
+            <h3 class="collection-title">스튜디오 데스크 &amp; 루버 수납장</h3>
+            <p class="collection-desc">
+              시선을 분산시키는 배선과 사무용품을 상판 하부 트레이에 깔끔히 수납하도록 설계한 데스크와, 세로 루버 결이 정제된 리듬감을 만드는 크레덴자 수납장입니다. 홈 오피스와 임원실 모두에 안정적으로 어우러집니다.
+            </p>
+            <div class="spec-table">
+              <div class="spec-row">
+                <span class="spec-label">주요 소재</span>
+                <span class="spec-value">유럽산 스모크드 오크 · 흑색 분체 스틸 프레임</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-label">표준 규격</span>
+                <span class="spec-value tabular">데스크 W 1800 × D 780 × H 730 mm</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-label">제작 특징</span>
+                <span class="spec-value">매립형 멀티탭 덕트 · 주문 후 5주 소요</span>
+              </div>
+            </div>
+            <button type="button" class="collection-action" data-inquire="워크스페이스 (데스크·수납장)">
+              <span>워크스페이스 문의하기</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" aria-hidden="true">
+                <line x1="4" y1="12" x2="20" y2="12" />
+                <polyline points="14 6 20 12 14 18" />
+              </svg>
+            </button>
+          </article>
+
+          <!-- 04. Bespoke / Architectural Order-Made -->
+          <article class="collection-card reveal reveal-delay-1" data-category="bespoke">
+            <div class="collection-frame tone-dark">
+              <svg viewBox="0 0 640 480" fill="none" aria-label="공간 맞춤 제작 도면과 월 빌트인 입면 그래픽">
+                <!-- Blueprint Background Grid -->
+                <g stroke="#CFCAC2" stroke-opacity="0.1" stroke-width="0.75">
+                  <line x1="80" y1="48" x2="80" y2="432" />
+                  <line x1="160" y1="48" x2="160" y2="432" />
+                  <line x1="240" y1="48" x2="240" y2="432" />
+                  <line x1="320" y1="48" x2="320" y2="432" />
+                  <line x1="400" y1="48" x2="400" y2="432" />
+                  <line x1="480" y1="48" x2="480" y2="432" />
+                  <line x1="560" y1="48" x2="560" y2="432" />
+                  <line x1="48" y1="112" x2="592" y2="112" />
+                  <line x1="48" y1="192" x2="592" y2="192" />
+                  <line x1="48" y1="272" x2="592" y2="272" />
+                  <line x1="48" y1="352" x2="592" y2="352" />
+                </g>
+
+                <!-- Built-in Architectural Library Wall Drafting -->
+                <rect x="96" y="102" width="448" height="250" stroke="#F7F5F0" stroke-opacity="0.78" stroke-width="1.25" />
+                <!-- Vertical Divisions -->
+                <line x1="208" y1="102" x2="208" y2="352" stroke="#F7F5F0" stroke-opacity="0.48" stroke-width="1" />
+                <line x1="320" y1="102" x2="320" y2="352" stroke="#F7F5F0" stroke-opacity="0.48" stroke-width="1" />
+                <line x1="432" y1="102" x2="432" y2="352" stroke="#F7F5F0" stroke-opacity="0.48" stroke-width="1" />
+                <!-- Horizontal Shelves -->
+                <line x1="96" y1="164" x2="544" y2="164" stroke="#F7F5F0" stroke-opacity="0.42" stroke-width="1" />
+                <line x1="96" y1="226" x2="544" y2="226" stroke="#F7F5F0" stroke-opacity="0.42" stroke-width="1" />
+                <line x1="96" y1="288" x2="544" y2="288" stroke="#F7F5F0" stroke-opacity="0.65" stroke-width="1.2" />
+
+                <!-- Solid Cabinet Lower Zone -->
+                <rect x="96" y="288" width="448" height="64" fill="#6E5D4F" fill-opacity="0.34" />
+                <!-- Reception / Island Counter Plan Overlay Accent -->
+                <rect x="208" y="226" width="224" height="62" fill="#F7F5F0" fill-opacity="0.06" />
+
+                <!-- Drafting Axis & Scale Callout -->
+                <line x1="96" y1="78" x2="544" y2="78" stroke="#CFCAC2" stroke-opacity="0.45" stroke-width="0.8" />
+                <line x1="96" y1="72" x2="96" y2="84" stroke="#CFCAC2" stroke-opacity="0.65" stroke-width="0.9" />
+                <line x1="544" y1="72" x2="544" y2="84" stroke="#CFCAC2" stroke-opacity="0.65" stroke-width="0.9" />
+                <line x1="208" y1="74" x2="208" y2="82" stroke="#CFCAC2" stroke-opacity="0.45" stroke-width="0.8" />
+                <line x1="320" y1="74" x2="320" y2="82" stroke="#CFCAC2" stroke-opacity="0.45" stroke-width="0.8" />
+                <line x1="432" y1="74" x2="432" y2="82" stroke="#CFCAC2" stroke-opacity="0.45" stroke-width="0.8" />
+
+                <!-- Subtle Corner Registration Marks -->
+                <path d="M96 398 L544 398" stroke="#CFCAC2" stroke-opacity="0.4" stroke-width="0.8" stroke-dasharray="4 4" />
+                <text x="320" y="422" text-anchor="middle" fill="#CFCAC2" fill-opacity="0.82" font-family="Noto Sans KR, sans-serif" font-size="11.5" letter-spacing="1.2">SCALE 1:20 · 현장 실측 기반 맞춤 설계</text>
+              </svg>
+            </div>
+            <div class="collection-meta-row">
+              <span>맞춤 제작 · 오더메이드 설계</span>
+              <span class="tabular">Bespoke</span>
+            </div>
+            <h3 class="collection-title">주거·상업 공간 오더메이드 제작</h3>
+            <p class="collection-desc">
+              빌트인 서재와 드레스룸부터 건축사사무소의 대형 회의 테이블, 부티크 스테이 및 호텔 로비 가구까지. 현장 실측 후 도면과 수종 샘플을 함께 검토하여 공간의 치수에 완벽히 맞물리는 가구를 제작합니다.
+            </p>
+            <div class="spec-table">
+              <div class="spec-row">
+                <span class="spec-label">적용 범위</span>
+                <span class="spec-value">주거 특화 · 회의실 · 리셉션 · 상업 라운지</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-label">진행 절차</span>
+                <span class="spec-value">상담 및 실측 → 도면 제안 → 공방 제작 → 직접 시공</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-label">제작 일정</span>
+                <span class="spec-value">도면 확정 후 6~8주 (프로젝트 규모별 협의)</span>
+              </div>
+            </div>
+            <button type="button" class="collection-action" data-inquire="맞춤 제작 (주거·상업)">
+              <span>맞춤 제작 상담하기</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" aria-hidden="true">
+                <line x1="4" y1="12" x2="20" y2="12" />
+                <polyline points="14 6 20 12 14 18" />
+              </svg>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         4. TRUST ELEMENTS (Metrics + Reviews)
+    ================================================================== -->
+    <section class="trust-section" id="trust" aria-labelledby="trustTitle">
+      <div class="container">
+        <div class="grid-12 section-head">
+          <div class="section-head-left reveal">
+            <span class="kicker">03. 신뢰 기준 및 납품 사례</span>
+          </div>
+          <div class="section-head-right reveal reveal-delay-1">
+            <h2 class="section-title" id="trustTitle">오래 머문 공간이 증명하는 완성도</h2>
+            <p class="section-lead">
+              자체 공방의 일관된 품질 관리와 명확한 보증 기준을 바탕으로, 개인 주거와 상업 공간 모두에서 신뢰를 쌓아왔습니다.
+            </p>
+          </div>
+        </div>
+
+        <!-- Quantitative Trust Indicators -->
+        <div class="metrics-grid reveal">
+          <div class="metric-item">
+            <span class="metric-value tabular">28년</span>
+            <span class="metric-label">누적 제작 경력</span>
+            <span class="metric-note">1998년 서울 을지로 공방 출발</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value tabular">10년</span>
+            <span class="metric-label">A/S 무상 보증</span>
+            <span class="metric-note">원목 구조부 및 짜임 결구 기준</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value tabular">100%</span>
+            <span class="metric-label">국내 자체 공방 생산</span>
+            <span class="metric-note">경기 남양주 직영 제1·2공방 제작</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value tabular">1,420건</span>
+            <span class="metric-label">주거·상업 납품 실적</span>
+            <span class="metric-note">맞춤 프로젝트 누적 완료 기준</span>
+          </div>
+        </div>
+
+        <!-- 3 Attributable Customer & Commercial Reviews -->
+        <div class="reviews-grid">
+          <article class="review-item reveal">
+            <div class="review-space">
+              <span>주거 공간</span>
+              <span aria-hidden="true">·</span>
+              <span>서울 한남동 단독주택</span>
+            </div>
+            <blockquote class="review-quote">
+              “화이트오크 6인 식탁과 거실장을 들인지 3년이 지났습니다. 아이들과 매일 쓰는데도 상판 휨이나 이음새 흔들림이 전혀 없고, 오히려 처음보다 결이 차분하게 익어가며 집에 가장 잘 어울리는 중심이 되었습니다.”
+            </blockquote>
+            <div class="review-author">
+              <span class="review-name">김정호 · 박지연</span>
+              <span class="review-org">아키텍트 식탁 · 플린스 테이블 구매 고객</span>
+            </div>
+          </article>
+
+          <article class="review-item reveal reveal-delay-1">
+            <div class="review-space">
+              <span>오피스 공간</span>
+              <span aria-hidden="true">·</span>
+              <span>서울 서교동 건축사사무소</span>
+            </div>
+            <blockquote class="review-quote">
+              “클라이언트 미팅이 잦은 공간이라 3.2m 월넛 회의 테이블의 비례와 배선 마감이 중요했습니다. 실측 단계에서 도면 오차를 세심히 잡아주셨고, 현장에 반입·수평 조정까지 공방 기사님이 직접 마무리해 신뢰가 깊어졌습니다.”
+            </blockquote>
+            <div class="review-author">
+              <span class="review-name">이도현 소장</span>
+              <span class="review-org">아틀리에 선 건축사사무소 · 맞춤 회의 테이블 납품</span>
+            </div>
+          </article>
+
+          <article class="review-item reveal reveal-delay-2">
+            <div class="review-space">
+              <span>상업 공간</span>
+              <span aria-hidden="true">·</span>
+              <span>제주 애월 부티크 스테이</span>
+            </div>
+            <blockquote class="review-quote">
+              “해풍과 습기가 많은 제주 환경에 맞춰 건조 함수율과 오일 마감을 별도로 제안해 주셨습니다. 객실 침대 프레임부터 로비 벤치까지 군더더기 없는 선으로 정리되어 숙소의 첫인상이 한결 단정해졌습니다.”
+            </blockquote>
+            <div class="review-author">
+              <span class="review-name">한서윤 대표</span>
+              <span class="review-org">스테이 고요 · 전 객실 가구 오더메이드 납품</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         5. CONTACT CTA + FOOTER
+    ================================================================== -->
+    <footer class="contact-footer" id="contact" aria-labelledby="contactTitle">
+      <div class="container">
+        <div class="grid-12 contact-grid">
+          <!-- Left Column: Closing Copy & Direct Call -->
+          <div class="contact-info reveal">
+            <span class="kicker kicker-light">04. 쇼룸 방문 및 맞춤 상담</span>
+            <h2 class="contact-title" id="contactTitle">
+              공간에 놓일 한 점의 가구,<br />쇼룸에서 직접 마주해 보세요.
+            </h2>
+            <p class="contact-lead">
+              서울 성수 쇼룸에서 수종별 원목 샘플과 마감 촉감을 확인하고, 전문 설계 상담을 받아보실 수 있습니다. 평일·주말 모두 사전 예약 시 더욱 여유롭게 안내해 드립니다.
+            </p>
+            <div class="contact-direct">
+              <a href="tel:0264081998" class="btn-phone tabular">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" aria-hidden="true">
+                  <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" />
+                </svg>
+                <span>02-6408-1998</span>
+              </a>
+              <button type="button" class="btn-ghost-dark" id="copyAddressBtn">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" aria-hidden="true">
+                  <rect x="9" y="9" width="11" height="11" />
+                  <path d="M5 15V4h11" />
+                </svg>
+                <span>쇼룸 주소 복사</span>
+              </button>
+            </div>
+            <div class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></div>
+          </div>
+
+          <!-- Right Column: Minimal Hairline Consultation Form -->
+          <div class="contact-form-wrap reveal reveal-delay-1">
+            <form class="inquiry-form" id="inquiryForm" novalidate>
+              <div class="form-field">
+                <label class="form-label" for="clientName">성함 또는 업체명</label>
+                <input class="form-input" type="text" id="clientName" name="clientName" placeholder="홍길동 / 스튜디오명" required />
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="clientPhone">연락처</label>
+                <input class="form-input tabular" type="tel" id="clientPhone" name="clientPhone" placeholder="010-0000-0000" required />
+              </div>
+
+              <div class="form-field full">
+                <label class="form-label" for="clientCategory">관심 분야</label>
+                <select class="form-select" id="clientCategory" name="clientCategory">
+                  <option value="리빙 (소파·테이블)">리빙 (소파·테이블)</option>
+                  <option value="다이닝 (식탁·체어)">다이닝 (식탁·체어)</option>
+                  <option value="워크스페이스 (데스크·수납장)">워크스페이스 (데스크·수납장)</option>
+                  <option value="맞춤 제작 (주거·상업)">맞춤 제작 (주거·상업)</option>
+                  <option value="쇼룸 방문 예약">쇼룸 방문 예약</option>
+                </select>
+              </div>
+
+              <div class="form-field full">
+                <label class="form-label" for="clientMessage">공간 유형 및 문의 내용</label>
+                <textarea class="form-textarea" id="clientMessage" name="clientMessage" placeholder="희망하시는 가구 규격, 납품 일정, 또는 방문 희망 일시를 남겨주세요."></textarea>
+              </div>
+
+              <div class="form-error form-field full" id="formError" role="alert" aria-live="assertive"></div>
+
+              <div class="form-submit-row">
+                <button type="submit" class="btn-submit">
+                  <span>상담 및 예약 신청</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" aria-hidden="true">
+                    <line x1="4" y1="12" x2="20" y2="12" />
+                    <polyline points="14 6 20 12 14 18" />
+                  </svg>
+                </button>
+                <span class="form-note">영업일 기준 24시간 이내 회신</span>
+              </div>
+
+              <div class="form-success" id="formSuccess" role="status" aria-live="polite">
+                <div class="form-success-title">상담 신청이 정상적으로 접수되었습니다.</div>
+                <p class="form-success-text" id="formSuccessDetail">
+                  남겨주신 연락처로 담당 디렉터가 순차 연락드리겠습니다.
+                </p>
+                <button type="button" class="form-reset-btn" id="formResetBtn">추가 문의 작성하기</button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Structured Footer Information -->
+        <div class="footer-grid">
+          <div class="footer-col-brand">
+            <div class="footer-brand">신도가구</div>
+            <p class="footer-text">
+              대표 김신도<br />
+              사업자등록번호 <span class="tabular">214-86-09128</span><br />
+              직영 공방 경기 남양주시 화도읍 경춘로 1842
+            </p>
+          </div>
+
+          <div class="footer-col-contact">
+            <div class="footer-heading">쇼룸 위치 및 연락처</div>
+            <p class="footer-text">
+              서울특별시 성동구 연무장길 41-2, 1·2층<br />
+              <a href="tel:0264081998" class="tabular">02-6408-1998</a><br />
+              <a href="mailto:studio@shindofurniture.kr">studio@shindofurniture.kr</a>
+            </p>
+          </div>
+
+          <div class="footer-col-hours">
+            <div class="footer-heading">쇼룸 영업시간</div>
+            <p class="footer-text tabular">
+              화요일 – 토요일 10:30 – 19:00<br />
+              일요일 12:00 – 18:00<br />
+              월요일 · 공휴일 사전 예약제 운영
+            </p>
+          </div>
+
+          <div class="footer-col-policy">
+            <div class="footer-heading">배송 및 보증 안내</div>
+            <p class="footer-text">
+              공방 전담 기사 직접 배송 및 수평 설치<br />
+              구조부·짜임 결구 10년 무상 A/S 보증<br />
+              원목 표면 샌딩·재오일링 유상 케어 지원
+            </p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© <span class="tabular">2026</span> 신도가구. All rights reserved.</span>
+          <a href="#top" class="back-to-top">
+            <span>맨 위로</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" aria-hidden="true">
+              <line x1="12" y1="20" x2="12" y2="4" />
+              <polyline points="6 10 12 4 18 10" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      'use strict';
+
+      var header = document.getElementById('siteHeader');
+      var menuToggle = document.getElementById('menuToggle');
+      var mobileMenu = document.getElementById('mobileMenu');
+      var menuIconOpen = document.getElementById('menuIconOpen');
+      var menuIconClose = document.getElementById('menuIconClose');
+
+      /* 1. Scroll Transition for Fixed Navigation Bar */
+      function updateHeaderState() {
+        if (!header) return;
+        if (window.scrollY > 40) {
+          header.classList.add('is-scrolled');
+        } else {
+          header.classList.remove('is-scrolled');
+        }
+      }
+      window.addEventListener('scroll', updateHeaderState, { passive: true });
+      updateHeaderState();
+
+      /* 2. Mobile Navigation Drawer Toggle */
+      function setMobileMenu(open) {
+        if (!menuToggle || !mobileMenu) return;
+        mobileMenu.classList.toggle('is-open', open);
+        mobileMenu.setAttribute('aria-hidden', String(!open));
+        menuToggle.setAttribute('aria-expanded', String(open));
+        menuToggle.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
+        if (menuIconOpen && menuIconClose) {
+          menuIconOpen.style.display = open ? 'none' : 'block';
+          menuIconClose.style.display = open ? 'block' : 'none';
+        }
+        if (open && header) {
+          header.classList.add('is-scrolled');
+        } else {
+          updateHeaderState();
+        }
+      }
+
+      if (menuToggle && mobileMenu) {
+        menuToggle.addEventListener('click', function () {
+          var isOpen = mobileMenu.classList.contains('is-open');
+          setMobileMenu(!isOpen);
+        });
+
+        mobileMenu.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            setMobileMenu(false);
+          });
+        });
+
+        document.addEventListener('keydown', function (event) {
+          if (event.key === 'Escape' && mobileMenu.classList.contains('is-open')) {
+            setMobileMenu(false);
+            menuToggle.focus();
+          }
+        });
+      }
+
+      /* 3. Calm Fade-Up Scroll Reveal using IntersectionObserver */
+      var revealTargets = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        var revealObserver = new IntersectionObserver(
+          function (entries, observer) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.14, rootMargin: '0px 0px -48px 0px' }
+        );
+        revealTargets.forEach(function (el) {
+          if (!el.classList.contains('is-visible')) {
+            revealObserver.observe(el);
+          }
+        });
+      } else {
+        revealTargets.forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+      }
+
+      /* 4. Active Nav Section Highlight */
+      var navLinks = document.querySelectorAll('.nav-links .nav-link');
+      var sections = document.querySelectorAll('main section[id], footer[id]');
+      if ('IntersectionObserver' in window && navLinks.length && sections.length) {
+        var sectionObserver = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                var id = entry.target.getAttribute('id');
+                navLinks.forEach(function (link) {
+                  var href = link.getAttribute('href');
+                  link.classList.toggle('is-active', href === '#' + id);
+                });
+              }
+            });
+          },
+          { rootMargin: '-40% 0px -50% 0px', threshold: 0 }
+        );
+        sections.forEach(function (sec) {
+          sectionObserver.observe(sec);
+        });
+      }
+
+      /* 5. Collection Filter Tabs */
+      var filterButtons = document.querySelectorAll('.filter-btn');
+      var collectionCards = document.querySelectorAll('.collection-card');
+
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var filter = btn.getAttribute('data-filter');
+          filterButtons.forEach(function (b) {
+            var active = b === btn;
+            b.classList.toggle('is-active', active);
+            b.setAttribute('aria-selected', String(active));
+          });
+
+          collectionCards.forEach(function (card) {
+            var category = card.getAttribute('data-category');
+            var visible = filter === 'all' || category === filter;
+            card.classList.toggle('is-hidden', !visible);
+            if (visible) {
+              card.classList.add('is-visible');
+            }
+          });
+        });
+      });
+
+      /* 6. Collection Card CTA -> Scroll & Pre-select Category in Inquiry Form */
+      var categorySelect = document.getElementById('clientCategory');
+      var clientNameInput = document.getElementById('clientName');
+      var inquireButtons = document.querySelectorAll('.collection-action[data-inquire]');
+
+      inquireButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var targetCategory = btn.getAttribute('data-inquire');
+          if (categorySelect && targetCategory) {
+            categorySelect.value = targetCategory;
+          }
+          var contactSection = document.getElementById('contact');
+          if (contactSection) {
+            contactSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+          window.setTimeout(function () {
+            if (clientNameInput) clientNameInput.focus({ preventScroll: true });
+          }, 550);
+        });
+      });
+
+      /* 7. Copy Showroom Address */
+      var copyAddressBtn = document.getElementById('copyAddressBtn');
+      var copyFeedback = document.getElementById('copyFeedback');
+      var showroomAddress = '서울특별시 성동구 연무장길 41-2, 1·2층';
+      var feedbackTimer = null;
+
+      function showCopyMessage(msg) {
+        if (!copyFeedback) return;
+        copyFeedback.textContent = msg;
+        if (feedbackTimer) window.clearTimeout(feedbackTimer);
+        feedbackTimer = window.setTimeout(function () {
+          copyFeedback.textContent = '';
+        }, 3200);
+      }
+
+      if (copyAddressBtn) {
+        copyAddressBtn.addEventListener('click', function () {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(showroomAddress).then(
+              function () {
+                showCopyMessage('쇼룸 주소가 복사되었습니다: ' + showroomAddress);
+              },
+              function () {
+                showCopyMessage('쇼룸 주소: ' + showroomAddress);
+              }
+            );
+          } else {
+            showCopyMessage('쇼룸 주소: ' + showroomAddress);
+          }
+        });
+      }
+
+      /* 8. Inquiry Form Client-Side Validation & Confirmation */
+      var inquiryForm = document.getElementById('inquiryForm');
+      var formError = document.getElementById('formError');
+      var formSuccess = document.getElementById('formSuccess');
+      var formSuccessDetail = document.getElementById('formSuccessDetail');
+      var formResetBtn = document.getElementById('formResetBtn');
+
+      if (inquiryForm) {
+        inquiryForm.addEventListener('submit', function (event) {
+          event.preventDefault();
+          var nameVal = document.getElementById('clientName').value.trim();
+          var phoneVal = document.getElementById('clientPhone').value.trim();
+          var categoryVal = document.getElementById('clientCategory').value;
+
+          if (!nameVal) {
+            formError.textContent = '성함 또는 업체명을 입력해 주세요.';
+            document.getElementById('clientName').focus();
+            return;
+          }
+
+          if (!phoneVal || phoneVal.replace(/[^0-9]/g, '').length < 8) {
+            formError.textContent = '올바른 연락처를 입력해 주세요.';
+            document.getElementById('clientPhone').focus();
+            return;
+          }
+
+          formError.textContent = '';
+          inquiryForm.querySelectorAll('.form-field:not(.form-error), .form-submit-row').forEach(function (node) {
+            node.style.display = 'none';
+          });
+          if (formSuccessDetail) {
+            formSuccessDetail.textContent =
+              nameVal + '님의 [' + categoryVal + '] 문의가 접수되었습니다. 입력하신 번호(' + phoneVal + ')로 영업일 기준 24시간 이내 안내드리겠습니다.';
+          }
+          if (formSuccess) {
+            formSuccess.classList.add('is-visible');
+          }
+        });
+      }
+
+      if (formResetBtn && inquiryForm) {
+        formResetBtn.addEventListener('click', function () {
+          inquiryForm.reset();
+          inquiryForm.querySelectorAll('.form-field, .form-submit-row').forEach(function (node) {
+            node.style.display = '';
+          });
+          if (formSuccess) {
+            formSuccess.classList.remove('is-visible');
+          }
+          if (formError) {
+            formError.textContent = '';
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
